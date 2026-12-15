@@ -9,7 +9,8 @@ Multi-Utility Toolkit is a Python-based console application that combines multip
 - math
 - random
 - uuid
-##here is screenshot of output
+
+## here is screenshot of output
 datetime and time operations :<img width="1917" height="1011" alt="Screenshot 2026-12-15 212516" src="https://github.com/user-attachments/assets/5d587079-aa3f-40a8-9a1b-4a73a70c5579" />
 mathematical operations :<img width="1917" height="988" alt="Screenshot 2026-12-15 212550" src="https://github.com/user-attachments/assets/9ec904fc-ac9a-4fad-9a76-1f121346eebb" />
 random generations :<img width="1917" height="1001" alt="Screenshot 2026-12-15 212618" src="https://github.com/user-attachments/assets/706c00a8-86ef-401e-8dc6-81b88e5e19f8" />
